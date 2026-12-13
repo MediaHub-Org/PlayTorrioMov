@@ -787,7 +787,8 @@ Fix flatpak suspend + shortcut focus loss; retry failed catalogs
 ### Keep the docs current
 
 - `CHANGELOG.md` — a `[Unreleased]` entry for anything user-visible.
-- `docs/ROADMAP.md` — **pending work only**. Anything that shipped belongs in
+- `docs/ROADMAP.md` — a pointer to the AgenticHub central roadmap, which
+  carries **pending work only**. Anything that shipped belongs in
   the changelog, any rule for writing code belongs in this file, and settled
   scope decisions live under §12 below. The roadmap is a list of what is left,
   not a record of what happened.
